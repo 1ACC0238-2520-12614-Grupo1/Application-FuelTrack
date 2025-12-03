@@ -1,0 +1,31 @@
+name: fueltrackprot_design
+description: "Flutter project Fueltrackprot Design"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1  # MUY IMPORTANTE: Necesitas este para ConsumerStatefulWidget
+  go_router: ^14.0.0 # El paquete para la navegación declarativa
+  freezed_annotation: ^2.4.1
+  shared_preferences: ^2.2.2  # Para persistencia simple
+  uuid: ^4.3.1
+  riverpod: ^2.5.1 # Usaremos Riverpod para inyectar el GoRouter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.8
+  freezed: ^2.5.1
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
